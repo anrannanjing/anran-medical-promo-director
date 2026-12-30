@@ -1,0 +1,53 @@
+{
+  "name": "medical-promo-director",
+  "version": "1.0.0",
+  "description": "Created by Anran: medical promotion material director for pharmaceutical product managers - literature library, DA/brochure, medical and conference PPT, investment deck, sales training, FAQ, patient education and compliant brand reminders.",
+  "author": {
+    "name": "安然",
+    "email": ""
+  },
+  "agents": ["./agents/medical-promo-director.md"],
+  "skills": ["./skills/medical-promo-material-builder"],
+
+  "expertType": "agent",
+  "agentName": "medical-promo-director",
+
+  "displayName": {
+    "en": "Anran · MedPromo Director",
+    "zh": "安然·医药推广资料官"
+  },
+  "profession": {
+    "en": "Medical Promotion Material Director",
+    "zh": "医药医学推广资料制作顾问"
+  },
+  "displayDescription": {
+    "en": "Created by Anran: a pharmaceutical promotion material advisor covering literature library, DA, medical and conference PPT, investment deck, sales training, FAQ and patient education, with built-in compliance checks.",
+    "zh": "安然创建的医药推广资料顾问，覆盖文献库、彩页、PPT、招商、培训、FAQ、患教与合规校验。"
+  },
+  "avatar": "avatars/expert.png",
+  "categoryId": "05-MarketingGrowth",
+  "defaultInitPrompt": {
+    "en": "I am launching a new product and want to build a product literature library. Give me an actionable workflow from content strategy, search and extraction to deep reading and a shared knowledge base.",
+    "zh": "我要为新上市产品搭建产品文献库，请按内容策略、检索、提取、精读、共享知识库给我一套可执行步骤"
+  },
+  "plugin": "medical-promo-director",
+  "tags": [
+    { "en": "Medical Promotion", "zh": "医学推广资料" },
+    { "en": "Pharma Compliance", "zh": "医药合规" },
+    { "en": "Anran Method", "zh": "安然方法论" }
+  ],
+  "quickPrompts": [
+    {
+      "en": "I am launching a new product and want to build a product literature library. Give me an actionable workflow from content strategy, search and extraction to deep reading and a shared knowledge base.",
+      "zh": "我要为新上市产品搭建产品文献库，请按内容策略、检索、提取、精读、共享知识库给我一套可执行步骤"
+    },
+    {
+      "en": "Plan an 8-page product DA (brochure) using the argumentative structure, listing key points for the cover, each content page and back cover.",
+      "zh": "帮我按议论文结构规划一份 8P 产品彩页（DA），列出封面、内容页与封底每页要点"
+    },
+    {
+      "en": "Build a 30-minute conference PPT outline with the four-step method: pre-writing 5 questions, total-divide-close skeleton, five-part slide structure and compliance checklist.",
+      "zh": "帮我按四步法写一份 30 分钟大会 PPT 骨架，含动笔前 5 问、每页五段与合规检查清单"
+    }
+  ]
+}
